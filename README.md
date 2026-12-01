@@ -79,7 +79,7 @@ Currently building low-level systems from scratch. I enjoy understanding how thi
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ManandeepSingh1196&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=true)
 
-![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=ManandeepSingh1196&theme=tokyonight&hide_border=false)
+![GitHub Streak](https://streak-stats.demolab.com/?user=ManandeepSingh1196&theme=tokyonight&hide_border=false)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ManandeepSingh1196&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
 
