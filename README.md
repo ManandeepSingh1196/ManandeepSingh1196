@@ -76,7 +76,7 @@ interests:
 <table>
   <tr>
     <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=ManandeepSingh1196&amp;theme=tokyonight&amp;hide_border=false&amp;include_all_commits=false&amp;count_private=true" width="400" alt="GitHub Stats" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManandeepSingh1196&amp;theme=tokyonight&amp;hide_border=false&amp;include_all_commits=false&amp;count_private=true&amp;layout=compact" width="400" alt="Top Languages" />
     </td>
     <td>
       <img src="https://streak-stats.demolab.com/?user=ManandeepSingh1196&amp;theme=tokyonight&amp;hide_border=false" width="400" alt="GitHub Streak" />
@@ -84,7 +84,7 @@ interests:
   </tr>
 </table>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManandeepSingh1196&amp;theme=tokyonight&amp;hide_border=false&amp;include_all_commits=false&amp;count_private=true&amp;layout=compact" width="55%" alt="Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=ManandeepSingh1196&amp;theme=tokyonight&amp;hide_border=false&amp;include_all_commits=false&amp;count_private=true" width="60%" alt="GitHub Stats" />
 
 </div>
 
