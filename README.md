@@ -73,10 +73,34 @@ Currently building low-level systems from scratch. I enjoy understanding how thi
 
 ---
 
-### GitHub Activity
+<h3 align="center">GitHub Activity</h3>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/overview.dark.svg" />
+  <img src="./assets/overview.light.svg" width="100%" alt="GitHub Overview" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions.dark.svg" />
+  <img src="./assets/contributions.light.svg" width="100%" alt="Contribution History" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages.dark.svg" />
+  <img src="./assets/languages.light.svg" width="100%" alt="Language Statistics" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/rhythm.dark.svg" />
+  <img src="./assets/rhythm.light.svg" width="100%" alt="Contribution Rhythm" />
+</picture>
+
+---
+
+### Random Dev Quote
 
 <div align="center">
 
-![Contribution Snake](https://raw.githubusercontent.com/ManandeepSingh1196/ManandeepSingh1196/output/github-contribution-grid-snake.svg)
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
 </div>
