@@ -2,9 +2,6 @@
 
 # Manandeep Singh
 
-
-Building things from the metal up.
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/manandeep-singh-lamba)
 [![X](https://img.shields.io/badge/@maus__911-000000?style=flat&logo=x&logoColor=white)](https://x.com/maus_911)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:manan801p@gmail.com)
@@ -24,12 +21,10 @@ interests:
   - Systems Programming
   - Computer Architecture
   - Emulation & Reverse Engineering
-  - Performance Engineering
+  - Game Development
   - AI / ML
   - Quantitative Finance
 ```
-
-Currently building low-level systems from scratch. I enjoy understanding how things work beneath the abstractions, from memory allocators and emulators to infrastructure and algorithms.
 
 ### Tech Stack
 
@@ -77,11 +72,18 @@ Currently building low-level systems from scratch. I enjoy understanding how thi
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ManandeepSingh1196&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=true)
+<table>
+  <tr>
+    <td>
+      <img src="https://github-readme-stats.vercel.app/api?username=ManandeepSingh1196&amp;theme=tokyonight&amp;hide_border=false&amp;include_all_commits=false&amp;count_private=true" width="400" alt="GitHub Stats" />
+    </td>
+    <td>
+      <img src="https://streak-stats.demolab.com/?user=ManandeepSingh1196&amp;theme=tokyonight&amp;hide_border=false" width="400" alt="GitHub Streak" />
+    </td>
+  </tr>
+</table>
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=ManandeepSingh1196&theme=tokyonight&hide_border=false)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ManandeepSingh1196&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManandeepSingh1196&amp;theme=tokyonight&amp;hide_border=false&amp;include_all_commits=false&amp;count_private=true&amp;layout=compact" width="55%" alt="Top Languages" />
 
 </div>
 
