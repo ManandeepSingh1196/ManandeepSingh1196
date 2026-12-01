@@ -73,27 +73,17 @@ Currently building low-level systems from scratch. I enjoy understanding how thi
 
 ---
 
-<h3 align="center">GitHub Activity</h3>
+<h3 align="center">GitHub Stats</h3>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/overview.dark.svg" />
-  <img src="./assets/overview.light.svg" width="100%" alt="GitHub Overview" />
-</picture>
+<div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions.dark.svg" />
-  <img src="./assets/contributions.light.svg" width="100%" alt="Contribution History" />
-</picture>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ManandeepSingh1196&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=true)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages.dark.svg" />
-  <img src="./assets/languages.light.svg" width="100%" alt="Language Statistics" />
-</picture>
+![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=ManandeepSingh1196&theme=tokyonight&hide_border=false)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/rhythm.dark.svg" />
-  <img src="./assets/rhythm.light.svg" width="100%" alt="Contribution Rhythm" />
-</picture>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ManandeepSingh1196&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+
+</div>
 
 ---
 
