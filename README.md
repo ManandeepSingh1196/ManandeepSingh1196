@@ -77,4 +77,6 @@ Currently building low-level systems from scratch. I enjoy understanding how thi
 
 <div align="center">
 
-![Contribution Snake](https://raw
+![Contribution Snake](https://raw.githubusercontent.com/ManandeepSingh1196/ManandeepSingh1196/output/github-contribution-grid-snake.svg)
+
+</div>
